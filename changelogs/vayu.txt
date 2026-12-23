@@ -1,5 +1,54 @@
 Changelog
 =========
+23/12/2026 (Lunaris AOSP 3.14 Official Release)
+-----------------------------------------------
+Build: Lunaris-AOSP-vayu-Official-3.14-GMS-2026122315
+
+=== Lunaris AOSP 3.14 (Source / Official) ===
+- Security Patch: Updated to December 2026 (2026-12-01)
+- Status Bar: Updated ColorOS-style VoLTE, VoNR, Vo5G, and VoWiFi icons
+- Lockscreen / Widgets: Added small clock layouts for independent extra info widgets
+- Extra Info Widgets: Added Ringer slider, CPU, and RAM widgets
+- Quick Settings: Full-color OmniJaws weather icon in 1x1 Modular QS tiles
+- Removed: Duck RKP provisioning & Wallpaper Glymps
+- Mid-December hotfixes: General stability and minor bug fixes
+
+=== Device & Custom Changes (vayu / Xiaomi-13T-Hype) ===
+[Incremental Delta OTA]
+- Implemented real incremental (delta) OTA support (212 MB instead of 2.88 GB)
+- Fixed AOSP 16 PartitionMapFromTargetFiles zip handling in common.py
+- Added target_files.zip hardlink staging in bacon.mk + automated delta build & HF upload in createjson.sh
+- Updated releasetools.py: IncrementalOTA preserves user's 120/130 Hz DTBO and 675/692 MHz GPU selection without strict /boot SHA1 aborts
+- Updated Updater (NetworkUpdate.kt): automatic delta selection by ro.system.build.date.utc with full OTA fallback
+
+[Root / Kernel / SukiSU-Nova]
+- Updated SukiSU-Nova manager to v3.0.0 (35000, package ikkfbl.ivybov.btqalv) built from latest source (4d2be92)
+- Switched manager signing to local sukisu-key.jks & added certificate to kernel apk_sign.c (alongside upstream key)
+- Updated KSU_VERSION := 35000 and KSU_PACKAGE_NAME ?= ikkfbl.ivybov.btqalv in kernel Makefile
+- Synced native libraries (libkernelsu.so, libadbroot.so, libkptools.so, libksud.so) in device/xiaomi/vayu/apps/SukiSU and device.mk
+- Kernel NFC (nq-nci.c): added short retry loop on -ENOTCONN / -EAGAIN in nfc_write() to prevent early-boot HAL SIGABRT
+
+[Launcher3 & UI Performance]
+- Restored ColorOS launcher animations (reverted QPR regression) while keeping AppAnimationSpeed
+- QuickstepBackgroundBlurHelper: removed redundant full-screen double-blur snapshot
+- PreviewBackground: GPU RuntimeShader path instead of CPU fallback mesh
+- ThemedIconDelegate & MonochromeIconFactory: GPU RenderNode cache + 256-entry LUT
+- LauncherViewOverscroll: debounced layout tree walk (200ms)
+- QuickspaceController & FolderIcon: deferred weather lookup & removed duplicate blur state updates
+- LauncherPrefs & AxViewBackdropBlur: cached unlock/prefs/singleton lookups, eliminated per-frame allocations
+
+[Memory, Connectivity & Stability]
+- Configured permanent 4 GB lz4 ZRAM (fstab_dynamic.qcom + init.xiaomi.rc, swappiness=100, page-cluster=0)
+- Fixed SoftAP WPA3 + 2.4 GHz support (config_wifi_softap_sae_supported=true in WifiResourcesOverlayCommon)
+- Fixed SystemUI wmshell.main Bubbles NPE (BubbleData / BubbleController)
+- Fixed SystemUI Depth Wallpaper ENOENT spam (file existence guard in WallpaperDepthUtils.java)
+
+[Localization (Russian)]
+- Massive system-wide Russian translation sweep (+4,031 strings across 60+ modules: Settings, Singularity, SystemUI, Launcher3, LunarisMonet, LockStyles, Dialer, Telephony, Messaging, LatinIME, etc.)
+- Fixed aapt2 non-positional format errors in LunarisMonet, Singularity, and Telephony values-ru XMLs
+
+Changelog
+=========
 24/11/2026 (Lunaris AOSP 3.13 Official Release)
 -----------------------------------------------
 - OS: Updated base to Lunaris AOSP 3.13 (Android 16 QPR2, SPL: 2026-11-01)
