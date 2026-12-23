@@ -24,7 +24,17 @@
       "telegram": "https://t.me/+aErhUEdrIkY4YWY6",
       "dt": "https://github.com/Xiaomi-13T-Hype/android_device_xiaomi_vayu",
       "common-dt": "https://github.com/Xiaomi-13T-Hype/android_device_xiaomi_sm8150-common",
-      "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150"
+      "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150",
+      "incremental": [
+        {
+          "from_timestamp": 1798035987,
+          "filename": "Lunaris-AOSP-vayu-Official-3.14-GMS-2026122315-incremental-from-1798035987.zip",
+          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.14-GMS-2026122315-incremental-from-1798035987.zip",
+          "md5": "3a5f0c4a5c15156c03b7e4f83f8bbf8e",
+          "sha256": "115f5a8ef847d0af81a0e01140dfe02d6308a07e8e4bc46b2f34fbd923a841ca",
+          "size": 222106767
+        }
+      ]
     }
   ]
 }
