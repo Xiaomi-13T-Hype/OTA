@@ -4,12 +4,12 @@
       "maintainer": "Xiaomi-13T-Hype | モトテーパー",
       "oem": "Xiaomi",
       "device": "vayu",
-      "filename": "Lunaris-AOSP-vayu-Official-3.14-GMS-2026122412.zip",
-      "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.14-GMS-2026122412.zip",
-      "timestamp": 1798115804,
-      "md5": "26b1c40bb8a39769e3773a7408cf007b",
-      "sha256": "2c917b3ac8a1557c282808907b48a27497511119e146d5679f28a54c8856c1bf",
-      "size": 2956468375,
+      "filename": "Lunaris-AOSP-vayu-Official-3.14-GMS-2026122413.zip",
+      "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.14-GMS-2026122413.zip",
+      "timestamp": 1798120456,
+      "md5": "f955512d24277ac335fa1689124480e9",
+      "sha256": "b00591150069a5d45c1e9e6eeaa1a944b8b3513b4016c572c242679d9cb4b65c",
+      "size": 2956273841,
       "version": "3.14",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 36,
@@ -24,7 +24,17 @@
       "telegram": "https://t.me/+aErhUEdrIkY4YWY6",
       "dt": "https://github.com/Xiaomi-13T-Hype/android_device_xiaomi_vayu",
       "common-dt": "https://github.com/Xiaomi-13T-Hype/android_device_xiaomi_sm8150-common",
-      "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150"
+      "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150",
+      "incremental": [
+        {
+          "from_timestamp": 1798115804,
+          "filename": "Lunaris-AOSP-vayu-Official-3.14-GMS-2026122413-incremental-from-1798115804.zip",
+          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.14-GMS-2026122413-incremental-from-1798115804.zip",
+          "md5": "2fa145b679dd8f38b8ea3d68c20cb03a",
+          "sha256": "b99a9ef88b021a0f8b3c1926428256a4223a827261fbf167fccac8ad84884161",
+          "size": 1360701
+        }
+      ]
     }
   ]
 }
