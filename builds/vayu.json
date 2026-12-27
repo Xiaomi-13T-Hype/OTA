@@ -4,13 +4,13 @@
       "maintainer": "Xiaomi-13T-Hype | モトテーパー",
       "oem": "Xiaomi",
       "device": "vayu",
-      "filename": "Lunaris-AOSP-vayu-Official-3.14-GMS-2026122609.zip",
-      "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.14-GMS-2026122609.zip",
-      "timestamp": 1798278338,
-      "md5": "1ef5fe61385029d96af188ba3b2fe3b6",
-      "sha256": "760d991c710e1d58e991f3b72b5cdda929e9ae405eb1272ad4a71b7c1653fa3f",
-      "size": 3161483000,
-      "version": "3.14",
+      "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122714.zip",
+      "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122714.zip",
+      "timestamp": 1798380286,
+      "md5": "d6b24aa58581c49b3f0ffad9f697e1dc",
+      "sha256": "fa38e85514268ae2d824ccbb42dee87c70d3ed9cde63931e47ffa29f2d83df54",
+      "size": 3165888615,
+      "version": "3.15",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 36,
       "buildtype": "Official",
@@ -27,12 +27,12 @@
       "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150",
       "incremental": [
         {
-          "from_timestamp": 1798274698,
-          "filename": "Lunaris-AOSP-vayu-Official-3.14-GMS-2026122609-incremental-from-1798274698.zip",
-          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.14-GMS-2026122609-incremental-from-1798274698.zip",
-          "md5": "017092aecdd0be27c91e6a5ecad251d9",
-          "sha256": "0fcd9cce5e265b6041b5e443a8cb5b78e6bd6ced9abbb1dddffbd9b8162eb51d",
-          "size": 74454541
+          "from_timestamp": 1798278338,
+          "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122714-incremental-from-1798278338.zip",
+          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122714-incremental-from-1798278338.zip",
+          "md5": "d90dbee0d75f97711c076eacb928eeb7",
+          "sha256": "7f337bc257cbbb6e65dbd0ed994f950da7f9c8c756a1c70bab2717aabfa7cd82",
+          "size": 336498441
         }
       ]
     }
