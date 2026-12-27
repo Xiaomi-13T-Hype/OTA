@@ -4,12 +4,12 @@
       "maintainer": "Xiaomi-13T-Hype | モトテーパー",
       "oem": "Xiaomi",
       "device": "vayu",
-      "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122721.zip",
-      "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122721.zip",
-      "timestamp": 1798406336,
-      "md5": "a9882d9409e25b0de2b42e5a2d86b7e0",
-      "sha256": "185fa072f7fd2e263824d0172e336ef9f1d48d1b25cf3bd9879fc86a8acf3db0",
-      "size": 3168688404,
+      "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122722.zip",
+      "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122722.zip",
+      "timestamp": 1798410514,
+      "md5": "7e030238e114b78d384b30356e5955cb",
+      "sha256": "7434b6bb3bca6d21a4328a20248e941304ae791073ecb6861031ebbb3f87c207",
+      "size": 3168733057,
       "version": "3.15",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 36,
@@ -27,12 +27,12 @@
       "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150",
       "incremental": [
         {
-          "from_timestamp": 1798403672,
-          "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122721-incremental-from-1798403672.zip",
-          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122721-incremental-from-1798403672.zip",
-          "md5": "e17de3ea146675b3aad0a1c2592ef533",
-          "sha256": "4f0fcbc21321985caeb3b82b480601b19c70b3f515fc4548631c317fd0ad1a40",
-          "size": 74575407
+          "from_timestamp": 1798406336,
+          "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122722-incremental-from-1798406336.zip",
+          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122722-incremental-from-1798406336.zip",
+          "md5": "0b680452dc5f89ee84a0510dc2897cd3",
+          "sha256": "1c56d2d140141d6cd14be2dd0b9374641bb0d43f5850c0d200c81a23d220748d",
+          "size": 104090249
         }
       ]
     }
