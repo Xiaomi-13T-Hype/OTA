@@ -6,10 +6,10 @@
       "device": "vayu",
       "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122808.zip",
       "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122808.zip",
-      "timestamp": 1798445367,
-      "md5": "e1ca7ecdab9e4cb74fe160911ca54af3",
-      "sha256": "43308df93cf55f46e50b4a1c9ad754b7d0ec1371b852b920d691d32cba585520",
-      "size": 3168692600,
+      "timestamp": 1798447682,
+      "md5": "7473033f4e46ee08b985d829c796ed3a",
+      "sha256": "480a4b9c7440867d8757cd56c0a91a21f561d0b1feecf536eb5cc1d0feff1a1c",
+      "size": 3168668262,
       "version": "3.15",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 36,
@@ -27,12 +27,12 @@
       "kernel": "https://github.com/Xiaomi-13T-Hype/android_kernel_xiaomi_sm8150",
       "incremental": [
         {
-          "from_timestamp": 1798410514,
-          "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122808-incremental-from-1798410514.zip",
-          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122808-incremental-from-1798410514.zip",
-          "md5": "d78c5ab0f9dba72f048862883240472b",
-          "sha256": "0d2e0ee0b59fefdd922e92f3389dd32948d10eaaebfc52095e549ead465f1236",
-          "size": 59557652
+          "from_timestamp": 1798445367,
+          "filename": "Lunaris-AOSP-vayu-Official-3.15-GMS-2026122808-incremental-from-1798445367.zip",
+          "download": "https://huggingface.co/datasets/MotoTaper/Lunaris-AOSP-Private-OTA/resolve/main/Lunaris-AOSP-vayu-Official-3.15-GMS-2026122808-incremental-from-1798445367.zip",
+          "md5": "7b02889e92f0df774e991a189904bc9f",
+          "sha256": "3f5967849e9eb21bc91ab3aa45c4518c1af5c21ebbc8b92e17f39add0e954aad",
+          "size": 56534067
         }
       ]
     }
